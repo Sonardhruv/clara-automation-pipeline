@@ -1,0 +1,19 @@
+{
+  "questions_or_unknowns": [
+    "business hours missing",
+    "services supported missing",
+    "emergency routing rules missing",
+    "office address missing"
+  ],
+  "account_id": "BENS-ELECTRIC",
+  "company_name": "Ben's Electric Solutions",
+  "contact_person": "John Smith",
+  "contact_phone": "403-555-1234",
+  "contact_email": "john@benselectric.com",
+  "business_hours": {
+    "days": [],
+    "start": "",
+    "end": "",
+    "timezone": ""
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "questions_or_unknowns": [],
+  "account_id": "ACME-001",
+  "company_name": "ACME HVAC Services",
+  "business_hours": {
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "start": "07:00",
+    "end": "18:00",
+    "timezone": "Eastern"
+  },
+  "office_address": "123 Main Street, Boston, MA 02101",
+  "services_supported": [
+    "Drain",
+    "Electrical Work",
+    "Hvac",
+    "Emergency",
+    "Electrical"
+  ],
+  "emergency_definition": [
+    "sewage backup",
+    "sewage",
+    "burst pipe"
+  ],
+  "emergency_routing_rules": [
+    "fails: 555-0199"
+  ],
+  "non_emergency_routing_rules": [
+    "fails: 555-0199"
+  ],
+  "after_hours_flow_summary": "we now have a backup number if the primary transfer fails: 555-0199",
+  "office_hours_flow_summary": "are now 7am to 6pm Monday through Friday, same timezone Eastern"
+}

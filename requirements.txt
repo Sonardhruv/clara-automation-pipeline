@@ -1,0 +1,3 @@
+# Clara - Zero-Cost Automation Pipeline for Retell AI Agent Configuration
+# Python 3.10+ required
+# Uses only standard library - no external dependencies

@@ -1,0 +1,34 @@
+{
+  "questions_or_unknowns": [
+    "contact_person missing",
+    "contact_phone missing",
+    "contact_email missing",
+    "office address missing",
+    "emergency routing rules missing",
+    "non-emergency routing rules missing"
+  ],
+  "account_id": "ACME-001",
+  "company_name": "ACME HVAC Services",
+  "business_hours": {
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "start": "07:00",
+    "end": "18:00",
+    "timezone": "Eastern"
+  },
+  "services_supported": [
+    "Electrical",
+    "Hvac"
+  ],
+  "emergency_definition": [
+    "burst pipe",
+    "sewage"
+  ],
+  "after_hours_flow_summary": "we now have a backup number if the primary transfer fails: 555-0199",
+  "office_hours_flow_summary": "are now 7am to 6pm Monday through Friday, same timezone Eastern"
+}

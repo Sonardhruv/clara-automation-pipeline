@@ -1,0 +1,16 @@
+Demo Call Transcript - ACME HVAC Services
+
+Account ID: ACME-001
+Company: ACME HVAC Services
+
+We are a full-service HVAC company. Our business hours are Monday through Friday, 8am to 5pm Eastern Time. We're located at 123 Main Street, Boston, MA 02101.
+
+Services we offer: HVAC repair, heating, cooling, emergency repair, maintenance, installation, and plumbing.
+
+We consider these situations an emergency: no heat, no AC, gas leak, flood, water leak, carbon monoxide. For emergencies we transfer to our 24/7 on-call technician. Non-emergency calls get routed to our dispatch during business hours.
+
+After hours flow: Greet caller, determine if emergency, collect name phone and address for emergencies, attempt transfer to on-call. If transfer fails take message and assure callback.
+
+Office hours flow: Greet, identify purpose, collect name and phone, route or transfer. Fallback: take message and confirm callback.
+
+Integration: We use our existing phone system for transfers.

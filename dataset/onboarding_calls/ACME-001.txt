@@ -1,0 +1,9 @@
+Onboarding Call - ACME HVAC Updates
+
+Account ACME-001. Company name: ACME HVAC Services. We're expanding our services to include electrical work and drain cleaning. Business hours are now 7am to 6pm Monday through Friday, same timezone Eastern.
+
+New emergency definition: add "burst pipe" and "sewage backup" to the list.
+
+Office address unchanged: 123 Main Street, Boston, MA 02101.
+
+After hours we now have a backup number if the primary transfer fails: 555-0199.

@@ -1,0 +1,29 @@
+{
+  "account_id": "CHAT",
+  "company_name": "G&M Pressure washing",
+  "contact_person": "Shelley Manley",
+  "contact_phone": "403-870-8494",
+  "contact_email": "info@benselectricsolutionsteam.com",
+  "business_hours": {
+    "days": [],
+    "start": "",
+    "end": "",
+    "timezone": ""
+  },
+  "office_address": "",
+  "services_supported": [],
+  "emergency_definition": [],
+  "emergency_routing_rules": [],
+  "non_emergency_routing_rules": [],
+  "call_transfer_rules": {},
+  "integration_constraints": [],
+  "after_hours_flow_summary": "",
+  "office_hours_flow_summary": "",
+  "questions_or_unknowns": [
+    "business hours missing",
+    "services supported missing",
+    "emergency routing rules missing",
+    "office address missing"
+  ],
+  "notes": ""
+}

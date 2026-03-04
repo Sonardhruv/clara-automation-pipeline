@@ -1,0 +1,54 @@
+{
+  "account_id": "ACME-HVAC",
+  "company_name": "ACME HVAC Services",
+  "contact_person": "",
+  "contact_phone": "",
+  "contact_email": "",
+  "business_hours": {
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "start": "08:00",
+    "end": "17:00",
+    "timezone": "Eastern"
+  },
+  "office_address": "123 Main Street, Boston, MA 02101.",
+  "services_supported": [
+    "Repair",
+    "Maintenance",
+    "Cooling",
+    "Hvac",
+    "Installation",
+    "Plumbing",
+    "Heating"
+  ],
+  "emergency_definition": [
+    "no heat",
+    "no ac",
+    "flood",
+    "gas leak",
+    "carbon monoxide"
+  ],
+  "emergency_routing_rules": [],
+  "non_emergency_routing_rules": [],
+  "call_transfer_rules": {
+    "default": "our 24/7 on-call technician"
+  },
+  "integration_constraints": [
+    "We use our existing phone system for transfers"
+  ],
+  "after_hours_flow_summary": "Greet caller, determine if emergency, collect name phone and address for emergencies, attempt transfer to on-call",
+  "office_hours_flow_summary": "are Monday through Friday, 8am to 5pm Eastern Time",
+  "questions_or_unknowns": [
+    "contact_person missing",
+    "contact_phone missing",
+    "contact_email missing",
+    "emergency routing rules missing",
+    "non-emergency routing rules missing"
+  ],
+  "notes": ""
+}
